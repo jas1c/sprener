@@ -1,0 +1,3 @@
+*.py text eol=lf
+*.proto text eol=lf
+*.env text eol=lf
